@@ -1,0 +1,18 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+.vscode/
+.idea/
+*.log
+
+# Private / not part of the code
+/linkedin/
+/ui screen/
+/CONTEXT.md
+/Database plaaning.xlsx
+/frontend/public/

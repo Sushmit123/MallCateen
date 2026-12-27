@@ -1,0 +1,116 @@
+.login {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  width: min(100%, 500px);
+  margin: 0 auto;
+  padding: 28px 18px;
+  text-align: center;
+}
+
+.login__logo {
+  width: 400px;
+}
+
+.login h1 {
+  font-family: var(--font-fun);
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.login__bubble {
+  padding: 8px 22px;
+  border: 2px solid var(--brown);
+  border-radius: 4px 24px 24px;
+  background: var(--white);
+}
+
+.login__tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  width: 92%;
+  margin-bottom: -18px;
+}
+
+.login__tabs button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 8px;
+  border: 2px solid var(--brown);
+  border-bottom: 0;
+  border-radius: 14px 14px 0 0;
+  background: #fbe3cf;
+  color: var(--brown);
+  font-weight: 700;
+}
+
+.login__tabs button[aria-pressed='true'] {
+  background: var(--yellow);
+}
+
+.login__tabs img {
+  width: 26px;
+}
+
+.login__card {
+  width: 100%;
+  padding: 24px 20px;
+  border: 2px solid var(--brown);
+  border-radius: 22px 20px 24px 18px;
+  background: #fef9ec;
+  box-shadow: 5px 6px 0 #f8dfc0;
+  text-align: left;
+}
+
+.login__card form {
+  display: grid;
+  gap: 18px;
+}
+
+.login__card .field__box {
+  border-color: var(--brown);
+}
+
+.login__remember {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login__remember input {
+  width: 20px;
+  height: 20px;
+  accent-color: #e79a35;
+}
+
+.login__switch {
+  border: 0;
+  background: none;
+}
+
+.login__switch:hover {
+  text-decoration: underline;
+}
+
+.login__admin {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 20px;
+  border-radius: 14px;
+  background: var(--mint);
+  text-align: left;
+  text-decoration: none;
+}
+
+.login__admin img {
+  width: 54px;
+}
+
+.login__admin strong {
+  display: block;
+  font-size: 18px;
+}

@@ -1,0 +1,9 @@
+.payment-due {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--yellow-soft);
+}
+
+.payment-due strong {
+  font-size: 20px;
+}

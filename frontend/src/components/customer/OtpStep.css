@@ -1,0 +1,16 @@
+.otp {
+  display: grid;
+  gap: 18px;
+}
+
+.otp__links {
+  display: flex;
+  justify-content: space-between;
+}
+
+.otp__links button {
+  border: 0;
+  background: none;
+  color: var(--orange-text);
+  text-decoration: underline;
+}

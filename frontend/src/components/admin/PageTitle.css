@@ -1,0 +1,38 @@
+.page-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.page-title > img {
+  width: 44px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.page-title h2 {
+  font-size: clamp(20px, 2.2vw, 28px);
+}
+
+.page-title__side {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.page-title__side img {
+  height: 80px;
+}
+
+@media (max-width: 700px) {
+  .page-title > div:nth-child(2) {
+    flex: 1;
+  }
+
+  .page-title__side img {
+    display: none;
+  }
+}

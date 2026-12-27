@@ -1,0 +1,26 @@
+.tabs {
+  display: flex;
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-s);
+  background: var(--white);
+}
+
+.tabs button {
+  flex: 1 0 auto;
+  padding: 10px 18px;
+  border: 0;
+  border-right: 1.5px solid var(--line-soft);
+  background: none;
+  white-space: nowrap;
+}
+
+.tabs button:last-child {
+  border-right: 0;
+}
+
+.tabs button[aria-pressed='true'] {
+  background: var(--cream-dark);
+  font-weight: 700;
+}

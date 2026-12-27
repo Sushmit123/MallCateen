@@ -1,0 +1,36 @@
+.leaders {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.leaders li {
+  display: grid;
+  grid-template-columns: 34px minmax(90px, 1.1fr) minmax(60px, 2fr) 84px;
+  align-items: center;
+  gap: 10px;
+}
+
+.leaders img {
+  width: 34px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.leaders__track {
+  border-left: 1px solid var(--ink-soft);
+}
+
+.leaders__bar {
+  display: block;
+  height: 22px;
+  border-radius: 0 4px 4px 0;
+}
+
+.leaders__empty {
+  padding: 48px 0;
+  color: var(--ink-soft);
+  text-align: center;
+}

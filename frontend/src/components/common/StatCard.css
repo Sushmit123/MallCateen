@@ -1,0 +1,62 @@
+.stat {
+  --a: var(--coral);
+  --b: var(--yellow);
+  --c: var(--teal);
+  --d: var(--yellow);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+  padding: 20px 26px;
+  border: 2.5px solid #3b3531;
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 0 0, var(--a) 0 22px, transparent 23px),
+    radial-gradient(circle at 100% 0, var(--b) 0 26px, transparent 27px),
+    radial-gradient(circle at 100% 100%, var(--c) 0 22px, transparent 23px),
+    radial-gradient(circle at 0 100%, var(--d) 0 24px, transparent 25px), var(--white);
+  box-shadow: var(--shadow);
+}
+
+.stat--1 {
+  --a: var(--teal);
+  --c: #9fd0a9;
+}
+
+.stat--2 {
+  --c: #eeb1bd;
+  --d: var(--orange-soft);
+}
+
+.stat--3 {
+  --a: #a5d6cb;
+  --c: var(--orange);
+}
+
+.stat__text {
+  min-width: 0;
+}
+
+.stat h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.stat__value {
+  font-size: clamp(20px, 2vw, 30px);
+  font-weight: 800;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.stat__note {
+  font-size: 14px;
+}
+
+.stat img {
+  flex: none;
+  width: 72px;
+  height: 76px;
+  object-fit: contain;
+}

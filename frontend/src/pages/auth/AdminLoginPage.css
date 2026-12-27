@@ -1,0 +1,105 @@
+.admin-login {
+  position: relative;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 14px;
+  min-height: 100dvh;
+  padding: 24px 16px;
+  overflow: hidden;
+  background: var(--cream-admin);
+  text-align: center;
+}
+
+.admin-login__logo {
+  width: 520px;
+}
+
+.admin-login__ribbon {
+  padding: 10px 28px;
+  border: 2px solid var(--brown);
+  background: #fde4ad;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 50%, 100% 100%, 0 100%, 12px 50%);
+  font-weight: 700;
+}
+
+.admin-login__card {
+  display: grid;
+  gap: 16px;
+  width: min(100%, 480px);
+  padding: 26px 34px;
+  border: 2.5px solid var(--brown);
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 0 0, var(--coral) 0 34px, transparent 35px),
+    radial-gradient(circle at 100% 0, var(--yellow) 0 36px, transparent 37px),
+    radial-gradient(circle at 100% 100%, #9fd0a9 0 34px, transparent 35px),
+    radial-gradient(circle at 0 100%, var(--yellow) 0 32px, transparent 33px), #fefaf0;
+  box-shadow: 6px 7px 0 #e6d8c3;
+  text-align: left;
+}
+
+.admin-login__card h1 {
+  font-size: 26px;
+  text-align: center;
+}
+
+.admin-login__card a {
+  color: var(--ink-soft);
+  text-align: center;
+  text-decoration: none;
+}
+
+.admin-login__remember {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-login__remember input {
+  width: 19px;
+  height: 19px;
+}
+
+.admin-login__forgot {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+}
+
+.admin-login__deco {
+  position: absolute;
+  width: min(13vw, 170px);
+}
+
+.admin-login__deco--0 {
+  top: 4%;
+  left: 4%;
+}
+
+.admin-login__deco--1 {
+  top: 5%;
+  right: 4%;
+}
+
+.admin-login__deco--2 {
+  bottom: 4%;
+  left: 4%;
+}
+
+.admin-login__deco--3 {
+  right: 4%;
+  bottom: 4%;
+}
+
+@media (max-width: 860px) {
+  .admin-login__deco {
+    display: none;
+  }
+
+  .admin-login__card {
+    padding: 24px 20px;
+  }
+}

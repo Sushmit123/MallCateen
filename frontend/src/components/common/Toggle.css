@@ -1,0 +1,40 @@
+.toggle {
+  flex: none;
+  width: 52px;
+  height: 28px;
+  padding: 3px;
+  border: 0;
+  border-radius: 99px;
+  background: #cdbfae;
+  transition: background 0.2s;
+}
+
+.toggle__knob {
+  display: block;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--white);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 30%);
+  transition: transform 0.2s;
+}
+
+.toggle--on .toggle__knob {
+  transform: translateX(24px);
+}
+
+.toggle--green.toggle--on {
+  background: var(--green);
+}
+
+.toggle--stock:not(.toggle--on) {
+  background: var(--red);
+}
+
+.toggle--stock.toggle--on {
+  background: var(--green);
+}
+
+.toggle--orange.toggle--on {
+  background: #e79a35;
+}

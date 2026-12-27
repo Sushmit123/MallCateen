@@ -1,0 +1,18 @@
+.speech {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.speech p {
+  flex: 1;
+  padding: 12px 14px;
+  border: 2px solid var(--brown);
+  border-radius: 20px 20px 4px;
+  background: var(--white);
+  text-align: center;
+}
+
+.speech img {
+  width: 96px;
+}

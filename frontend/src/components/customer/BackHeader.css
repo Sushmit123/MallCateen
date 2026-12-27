@@ -1,0 +1,24 @@
+.back-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: calc(12px + env(safe-area-inset-top)) 16px 6px;
+  border-bottom: 2.5px solid var(--brown);
+  background: #fde6bb;
+}
+
+.back-header a {
+  padding: 4px 8px;
+  color: var(--brown);
+  font-size: 26px;
+  text-decoration: none;
+}
+
+.back-header h1 {
+  flex: 1;
+  font-size: 23px;
+}
+
+.back-header img {
+  height: 78px;
+}

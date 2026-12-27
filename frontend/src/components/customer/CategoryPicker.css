@@ -1,0 +1,28 @@
+.categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.categories button {
+  display: grid;
+  justify-items: center;
+  align-content: end;
+  gap: 6px;
+  padding: 10px 4px;
+  border: 2px solid var(--line-soft);
+  border-radius: 14px;
+  background: var(--white);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.categories button[aria-pressed='true'] {
+  border-color: var(--brown);
+  background: #fbeccb;
+}
+
+.categories img {
+  height: 50px;
+  object-fit: contain;
+}

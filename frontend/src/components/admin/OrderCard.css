@@ -1,0 +1,72 @@
+.order-card {
+  display: grid;
+  gap: 5px;
+  padding: 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--white);
+  font-size: 15px;
+}
+
+.order-card header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+}
+
+.order-card h3 {
+  font-size: 18px;
+}
+
+.order-card__note {
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--yellow-soft);
+  overflow-wrap: anywhere;
+}
+
+.order-card__collect {
+  color: var(--orange-text);
+}
+
+.order-card__progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.order-card progress {
+  flex: 1;
+  height: 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  background: var(--cream-dark);
+  appearance: none;
+}
+
+.order-card progress::-webkit-progress-bar {
+  background: var(--cream-dark);
+}
+
+.order-card progress::-webkit-progress-value {
+  background: var(--orange);
+}
+
+.order-card progress::-moz-progress-bar {
+  background: var(--orange);
+}
+
+.order-card footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.order-card footer > div {
+  display: flex;
+  gap: 8px;
+}

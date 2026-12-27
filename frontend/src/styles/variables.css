@@ -1,0 +1,40 @@
+:root {
+  --cream: #fdf8ec;
+  --cream-admin: #f9f5ea;
+  --cream-dark: #f4ead8;
+  --white: #ffffff;
+
+  --ink: #1d1712;
+  --ink-soft: #6b5d51;
+  --brown: #4a2c17;
+  --line: #dfc5a5;
+  --line-soft: #ecdfcb;
+
+  --yellow: #fbd472;
+  --yellow-soft: #fdebc0;
+  --orange: #f0934a;
+  --orange-soft: #fbdcb8;
+  --orange-text: #b84f12;
+  --mint: #cde9d5;
+  --green: #3f9e5a;
+  --green-text: #23743b;
+  --red: #d64545;
+  --red-soft: #f8b4ae;
+  --teal: #7fc4bd;
+  --coral: #f3a093;
+
+  /* Charts: checked for colour-blind separation. One colour per category, everywhere. */
+  --chart-chai: #dd6b20;
+  --chart-coffee: #0d9488;
+  --chart-snacks: #d9a021;
+  --chart-lunch: #a04a1e;
+  --chart-cold: #4c9a2a;
+
+  --radius-s: 10px;
+  --radius-m: 16px;
+  --radius-l: 24px;
+  --shadow: 0 3px 10px rgb(74 44 23 / 12%);
+
+  --font: 'Roboto Variable', Roboto, system-ui, sans-serif;
+  --font-fun: 'Comic Neue', 'Comic Sans MS', cursive;
+}

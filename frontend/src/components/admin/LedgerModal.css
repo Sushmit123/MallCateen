@@ -1,0 +1,4 @@
+.ledger__paid {
+  color: var(--green-text);
+  font-weight: 700;
+}

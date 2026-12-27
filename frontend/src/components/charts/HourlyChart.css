@@ -1,0 +1,41 @@
+.hourly {
+  min-width: 0;
+}
+
+.hourly__peak {
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.hourly__key {
+  color: var(--ink);
+}
+
+.hourly__empty {
+  padding: 60px 0;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+.hourly details {
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.hourly summary {
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.hourly table {
+  width: 100%;
+  margin-top: 8px;
+  border-collapse: collapse;
+}
+
+.hourly th,
+.hourly td {
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--line-soft);
+  text-align: left;
+}

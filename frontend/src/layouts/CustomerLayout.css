@@ -1,0 +1,15 @@
+.phone {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(100%, 560px);
+  min-height: 100dvh;
+  margin: 0 auto;
+  background: var(--cream);
+}
+
+@media (min-width: 600px) {
+  .phone {
+    box-shadow: 0 0 40px rgb(74 44 23 / 14%);
+  }
+}

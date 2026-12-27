@@ -1,0 +1,36 @@
+.pie {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px 28px;
+}
+
+.pie ul {
+  display: grid;
+  gap: 10px;
+}
+
+.pie li {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.pie small {
+  display: block;
+  color: var(--ink-soft);
+}
+
+.pie__dot {
+  flex: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+}
+
+.pie__empty {
+  padding: 48px 0;
+  color: var(--ink-soft);
+  text-align: center;
+}

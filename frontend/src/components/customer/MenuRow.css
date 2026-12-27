@@ -1,0 +1,83 @@
+.menu-row {
+  display: grid;
+  grid-template-columns: 66px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1.5px solid var(--line-soft);
+}
+
+.menu-row > img {
+  width: 66px;
+  height: 70px;
+  object-fit: contain;
+}
+
+.menu-row--out > img,
+.menu-row--out .menu-row__text {
+  opacity: 0.5;
+}
+
+.menu-row h3 {
+  font-size: 17px;
+}
+
+.menu-row p {
+  font-size: 14px;
+}
+
+.menu-row__text > strong {
+  color: var(--orange-text);
+  font-size: 17px;
+}
+
+.menu-row__sugar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.menu-row__sugar button {
+  padding: 3px 10px;
+  border: 1.5px solid var(--line);
+  border-radius: 99px;
+  background: var(--white);
+  font-size: 13px;
+}
+
+.menu-row__sugar button[aria-pressed='true'] {
+  border-color: var(--brown);
+  background: var(--yellow-soft);
+  font-weight: 700;
+}
+
+.menu-row__add {
+  box-shadow: none;
+}
+
+.menu-row__stepper {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border: 2px solid #d98146;
+  border-radius: 10px;
+  background: #fbbd8b;
+}
+
+.menu-row__stepper button {
+  width: 34px;
+  height: 36px;
+  border: 0;
+  background: none;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.menu-row__stepper output {
+  min-width: 32px;
+  background: var(--cream);
+  font-weight: 700;
+  line-height: 36px;
+  text-align: center;
+}

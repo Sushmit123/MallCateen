@@ -1,0 +1,59 @@
+.pay-mode {
+  display: grid;
+  gap: 10px;
+}
+
+.pay-mode__khata {
+  display: flex;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  background: #f1e9dc;
+  font-size: 14px;
+}
+
+.pay-mode__khata > div {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 12px;
+}
+
+.pay-mode__khata strong,
+.pay-mode__khata span {
+  display: block;
+}
+
+.pay-mode__active {
+  background: var(--yellow);
+  box-shadow: 0 0 0 2px #e0a344;
+}
+
+.pay-mode__khata label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 146px;
+  padding: 8px 10px;
+}
+
+.pay-mode__khata .toggle__knob {
+  display: block;
+}
+
+.pay-mode__direct {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pay-mode__direct button {
+  padding: 6px 16px;
+  border: 1.5px solid var(--line);
+  border-radius: 99px;
+  background: var(--white);
+}
+
+.pay-mode__direct button[aria-pressed='true'] {
+  border-color: var(--brown);
+  background: var(--yellow);
+  font-weight: 700;
+}

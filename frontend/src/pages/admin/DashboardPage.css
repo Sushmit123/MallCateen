@@ -1,0 +1,55 @@
+.dashboard__stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.dashboard__charts {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 18px;
+}
+
+.dashboard__bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(240px, 1fr);
+  gap: 18px;
+}
+
+.dashboard__samosa {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.dashboard__samosa img {
+  width: 60px;
+}
+
+.dashboard__alerts li {
+  padding: 8px 0;
+  border-bottom: 1.5px solid var(--line-soft);
+}
+
+.dashboard__brew {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.dashboard__brew h2 {
+  font-size: 17px;
+}
+
+.dashboard__brew img {
+  width: 120px;
+}
+
+@media (max-width: 1100px) {
+  .dashboard__charts,
+  .dashboard__bottom {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
